@@ -11,6 +11,6 @@
 
 ## 投递简历原件
 
-- `resumes/Shuai_Xu_Resume_A_Embedded_Firmware.pdf` — A 版（嵌入式/固件），2026-11-09 版
-- `resumes/Shuai_Xu_Resume_B_Hardware_Electrical_Test.pdf` — B 版（硬件/电气测试），2026-11-09 版
-- `resumes/Shuai_Xu_Resume_C_Robotics_Controls.pdf` — C 版（机器人/控制），2026-11-09 版
+- `resumes/Shuai_Xu_Resume_A_Embedded_Firmware.pdf` — A 版（嵌入式/固件），2026-12-13 版
+- `resumes/Shuai_Xu_Resume_B_Hardware_Electrical_Test.pdf` — B 版（硬件/电气测试），2026-12-13 版
+- `resumes/Shuai_Xu_Resume_C_Robotics_Controls.pdf` — C 版（机器人/控制），2026-12-13 版
