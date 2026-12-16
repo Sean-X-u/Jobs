@@ -8,6 +8,8 @@
 |---|---|---|---|---|
 | 2026-12-09 18:00 ET | Corvus Robotics | Product Implementation Engineer | #19 recruiter screen（Ravneet Gill） | [interviews/2026-12-09-corvus-robotics-product-implementation-engineer.md](interviews/2026-12-09-corvus-robotics-product-implementation-engineer.md) |
 | 2026-12-10 11:00 ET | Infraeo | Junior Product Engineer | #20 第二轮（Shane Daly） | [interviews/2026-12-10-infraeo-junior-product-engineer.md](interviews/2026-12-10-infraeo-junior-product-engineer.md) |
+| 2026-12-11 13:00 ET | Hard Tech Recruit | Electrical Engineer I/II | #21 intro call（Jules Haehn，电话） | [interviews/2026-12-11-hard-tech-recruit-electrical-engineer.md](interviews/2026-12-11-hard-tech-recruit-electrical-engineer.md) |
+| 2026-12-10 | Hounen Solar America | Equipment Engineer (Bilingual Mandarin) | #22 intro call（已举行） | [interviews/2026-12-10-hounen-solar-equipment-engineer.md](interviews/2026-12-10-hounen-solar-equipment-engineer.md) |
 
 ## 投递简历原件
 
